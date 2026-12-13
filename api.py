@@ -1,6 +1,7 @@
+import streamlit as st
+import requests
 
-
-api_key = st.secrets.get("GNEWS_API_KEY", "24472d4baba644f5b5f8817e987f5398")
+api_key = st.secrets.get("GNEWS_API_KEY", "")
 
 if not api_key:
     st.warning("Please configure your GNews API key in Streamlit Secrets.")
