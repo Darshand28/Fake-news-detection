@@ -1,4 +1,4 @@
-st.header("Live News Analysis")
+
 
 api_key = st.secrets.get("GNEWS_API_KEY", "24472d4baba644f5b5f8817e987f5398")
 
