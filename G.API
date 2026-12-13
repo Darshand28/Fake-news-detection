@@ -1,0 +1,1 @@
+DATA_PATH = BASE_DIR / "data" / "news.csv"
