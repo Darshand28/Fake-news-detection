@@ -3,7 +3,7 @@
 st.divider()
 st.header("🌐 Live News Analysis")
 
-api_key = st.secrets.get("GNEWS_API_KEY", "")
+api_key = st.secrets.get("24472d4baba644f5b5f8817e987f5398", "")
 
 if not api_key:
 
